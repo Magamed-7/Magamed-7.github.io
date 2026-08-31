@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Проекты: Мухаммад Негматов</title>
+<meta name="description" content="Четыре живых проекта в проде: Glossa, ZarinPay, Bon Appetit, Ometus Clinic. Реальный стек, реальные ссылки.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/fonts/phosphor/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%278%27 fill=%27%2305070a%27/%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%277%27 fill=%27%232dd4bf%27/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/css/style.css?v=8">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="container">
+    <a class="brand" href="index.html">
+      <span class="brand-mark"><span class="m1">M.NEGMATOV</span><span class="m2">PY / BACKEND</span></span>
+    </a>
+    <div class="nav-links" id="nav-links">
+      <a href="index.html" data-i18n="nav.about">Обо мне</a>
+      <a href="projects.html" class="active" data-i18n="nav.projects">Проекты</a>
+      <a href="resume.html" data-i18n="nav.resume">Резюме</a>
+      <a href="contact.html" data-i18n="nav.contact">Контакты</a>
+    </div>
+    <div class="nav-actions">
+      <div class="lang-switch">
+        <button data-lang="ru">RU</button>
+        <button data-lang="tg">TG</button>
+        <button data-lang="en">EN</button>
+      </div>
+      <a class="icon-btn" href="https://github.com/Magamed-7" target="_blank" rel="noopener" aria-label="GitHub"><i class="ph ph-github-logo"></i></a>
+      <button class="icon-btn" id="theme-toggle" aria-label="Переключить тему"><i class="ph ph-moon-stars"></i></button>
+      <button class="icon-btn nav-burger" id="nav-burger" aria-label="Меню"><i class="ph ph-list"></i></button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" style="padding:64px 0 12px">
+  <div class="container">
+    <h1 data-reveal style="max-width:18ch" data-i18n="projects.hero.title">Четыре проекта, четыре живых сервера</h1>
+    <p class="lede" data-reveal data-i18n="projects.hero.lede">Ниже не скриншоты Figma, а реальные страницы с реальным SSL. Открывайте прямо сейчас.</p>
+  </div>
+</header>
+
+<div class="container">
+
+  <div class="project-block">
+    <div class="project-split">
+      <img class="project-shot" src="assets/img/screenshots/glossa.png" alt="Скриншот интерфейса Glossa" data-reveal="right" data-lightbox="projects" data-src="assets/img/screenshots/glossa.png">
+      <div data-reveal="left">
+        <div class="project-eyebrow" style="color:var(--glossa)">glossa.best</div>
+        <h3>Glossa v2</h3>
+        <p class="one-liner">Платформа изучения языков и интервального повторения с AI-репетитором, построенная на 5 независимых сервисах.</p>
+        <div class="tags">
+          <span class="tag">FastAPI</span><span class="tag">Django Auth</span><span class="tag">React/Vite</span>
+          <span class="tag">PostgreSQL 18 · 56 таблиц</span><span class="tag">Redis 7</span><span class="tag">Celery + Beat</span>
+          <span class="tag">FastMCP</span><span class="tag">MinIO S3</span>
+        </div>
+        <ul>
+          <li>Продакшен на Ubuntu VPS (5 vCPU / 8 GB): 11 Docker-контейнеров во внутренней bridge-сети, Nginx с TLS 1.3 и авто-продлением через Certbot, HTTP/2, WebSocket-проксирование.</li>
+          <li>FastMCP-сервер с 11 инструментами — AI-репетитор получает динамический доступ к словарю и ошибкам студента.</li>
+          <li>Алгоритм интервальных повторений SuperMemo SM-2 с динамическим пересчётом фактора лёгкости, плюс собственный алгоритм оценки словарного запаса по CEFR.</li>
+          <li>Каскадный синтез речи: Edge-TTS с автоматическим переключением на локальные ONNX-модели Piper при сбоях сети. 78 pytest-тестов, 53 миграции Alembic.</li>
+        </ul>
+        <div class="links">
+          <a class="btn btn-primary" href="https://glossa.best" target="_blank" rel="noopener"><span data-i18n="btn.openSite">Открыть сайт</span> <i class="ph ph-arrow-up-right"></i></a>
+          <a class="btn btn-ghost" href="https://github.com/Magamed-7/Glossa-V2" target="_blank" rel="noopener"><i class="ph ph-github-logo"></i> <span data-i18n="btn.code">Код на GitHub</span></a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="project-block">
+    <div class="project-split reverse">
+      <img class="project-shot" src="assets/img/screenshots/zarinpay.png" alt="Скриншот интерфейса ZarinPay" data-reveal="left" data-lightbox="projects" data-src="assets/img/screenshots/zarinpay.png">
+      <div data-reveal="right">
+        <div class="project-eyebrow" style="color:var(--zarinpay)">zarinpay.glossa.best</div>
+        <h3>ZarinPay</h3>
+        <p class="one-liner">Модульный онлайн-банкинг: 11 приложений Django, 17 моделей, 88 эндпоинтов, собственный финансовый рейтинг.</p>
+        <div class="tags">
+          <span class="tag">Django 6</span><span class="tag">SQLite/PostgreSQL</span><span class="tag">Chart.js</span>
+          <span class="tag">ReportLab</span><span class="tag">5 LLM-провайдеров</span>
+        </div>
+        <ul>
+          <li>5-уровневый waterfall LLM fallback (Claude → Gemini → Groq → DeepSeek → OpenAI) с пулом ротации из 12 API-ключей — автоматический обход rate limit и сетевых сбоев.</li>
+          <li>Кредитный калькулятор: аннуитетные платежи с защитой от деления на ноль, автогенерация графика платежей и PDF-выписок через ReportLab.</li>
+          <li>Скоринг финансового рейтинга: 0–100 баллов по 5 критериям, кэш на 7 дней.</li>
+          <li>Отказоустойчивость курса валют: внешний Frankfurter API с 2-уровневым fallback на сохранённые и статические курсы.</li>
+        </ul>
+        <div class="links">
+          <a class="btn btn-primary" href="https://zarinpay.glossa.best" target="_blank" rel="noopener"><span data-i18n="btn.openSite">Открыть сайт</span> <i class="ph ph-arrow-up-right"></i></a>
+          <a class="btn btn-ghost" href="https://github.com/Magamed-7/Zarin-Bonk" target="_blank" rel="noopener"><i class="ph ph-github-logo"></i> <span data-i18n="btn.code">Код на GitHub</span></a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="project-block" data-reveal>
+    <div class="project-eyebrow" style="color:var(--bonappetit)">bonappetit.glossa.best · командный проект, 3 разработчика · роль: Team Lead</div>
+    <h3>Bon Appetit</h3>
+    <p class="one-liner" style="max-width:64ch">Экспресс-доставка еды на 4 независимых микросервисах. Спроектировал архитектуру Database-per-Service, поднял центральный API Gateway и в одиночку построил весь frontend, покрывающий фичи всех троих разработчиков.</p>
+    <img class="project-banner-shot" src="assets/img/screenshots/bonappetit.png" alt="Скриншот интерфейса Bon Appetit" data-lightbox="projects" data-src="assets/img/screenshots/bonappetit.png">
+    <div class="tags">
+      <span class="tag">FastAPI · 4 микросервиса</span><span class="tag">PostgreSQL · 37 таблиц</span><span class="tag">Redis pub/sub</span>
+      <span class="tag">Kafka</span><span class="tag">Stripe</span><span class="tag">React 18</span>
+    </div>
+    <div class="project-fact-strip">
+      <div class="project-fact"><b>API Gateway</b>единственная точка проверки JWT (Argon2), 2-шаговый retry при таймаутах, защита от подделки заголовков X-User-Id/X-User-Role</div>
+      <div class="project-fact"><b>AI-ассистент выбора блюд</b>Grounded SQL RAG с 3-уровневым каскадом (Groq → Groq Fallback → детерминированный SQL Builder), исключающим 500-е ошибки</div>
+      <div class="project-fact"><b>User Service — 12 модулей</b>email-аутентификация, семейные аккаунты с лимитами трат, tiered-кэшбэк 1–5%, Plus-подписки</div>
+      <div class="project-fact"><b>234 pytest-теста</b>включая 178 тестов на собственный User Service; единый React frontend без merge-конфликтов между тремя разработчиками</div>
+    </div>
+    <div class="links">
+      <a class="btn btn-primary" href="https://bonappetit.glossa.best" target="_blank" rel="noopener"><span data-i18n="btn.openSite">Открыть сайт</span> <i class="ph ph-arrow-up-right"></i></a>
+      <a class="btn btn-ghost" href="https://github.com/Magamed-7/Bon-Appetit" target="_blank" rel="noopener"><i class="ph ph-github-logo"></i> <span data-i18n="btn.code">Код на GitHub</span></a>
+    </div>
+  </div>
+
+  <div class="project-block">
+    <div class="project-split">
+      <img class="project-shot" src="assets/img/screenshots/ometus.png" alt="Скриншот интерфейса Ometus Clinic" data-reveal="right" data-lightbox="projects" data-src="assets/img/screenshots/ometus.png">
+      <div data-reveal="left">
+        <div class="project-eyebrow" style="color:var(--ometus)">ometus.glossa.best</div>
+        <h3>Ometus Clinic</h3>
+        <p class="one-liner">SaaS-платформа автоматизации клиник с диалоговой AI-регистратурой, которая не берёт на себя медицинский триаж.</p>
+        <div class="tags">
+          <span class="tag">FastAPI (async)</span><span class="tag">SQLAlchemy 2.0</span><span class="tag">asyncpg</span>
+          <span class="tag">WebSocket</span><span class="tag">React</span><span class="tag">i18n ru/tg/en</span>
+        </div>
+        <ul>
+          <li>Emergency Guard: трёхъязычный (ru/tg/en) модуль экстренного триажа на regex/эвристиках с окном отрицания в 30 символов, работающий до обращения к LLM.</li>
+          <li>Tool-calling слой для 8 медицинских инструментов с двухуровневым каскадом моделей (Groq → Gemini → детерминированный fallback) и контролем лимита токенов.</li>
+          <li>Алгоритм генерации расписания: 20-минутные свободные слоты с учётом смен врачей, графиков филиалов и отпусков.</li>
+          <li>318 pytest-asyncio тестов в 23 модулях, включая 52 теста на AI-инструменты и 46 тестов админ-панели.</li>
+        </ul>
+        <div class="links">
+          <a class="btn btn-primary" href="https://ometus.glossa.best" target="_blank" rel="noopener"><span data-i18n="btn.openSite">Открыть сайт</span> <i class="ph ph-arrow-up-right"></i></a>
+          <a class="btn btn-ghost" href="https://github.com/Magamed-7/Ometus-AI" target="_blank" rel="noopener"><i class="ph ph-github-logo"></i> <span data-i18n="btn.code">Код на GitHub</span></a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<section>
+  <div class="container contact-hero" data-reveal>
+    <h2 style="font-size:clamp(1.6rem,3.4vw,2.4rem)" data-i18n="projects.cta.title">Нужен похожий бэкенд?</h2>
+    <p data-i18n="projects.cta.lede">Пишите, если нужен разработчик, который доводит архитектуру до продакшена, а не до презентации.</p>
+    <div class="cta-row" style="justify-content:center">
+      <a class="btn btn-primary" href="contact.html"><i class="ph ph-envelope-simple"></i> <span data-i18n="btn.write">Написать</span></a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <p data-i18n="footer.rights">&copy; 2026 Мухаммад Негматов</p>
+    <div class="footer-links">
+      <a href="https://github.com/Magamed-7" target="_blank" rel="noopener" aria-label="GitHub"><i class="ph ph-github-logo"></i></a>
+      <a href="https://instagram.com/maga_jan_7" target="_blank" rel="noopener" aria-label="Instagram"><i class="ph ph-instagram-logo"></i></a>
+      <a href="mailto:teachermaga7@gmail.com" aria-label="Email"><i class="ph ph-envelope-simple"></i></a>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js?v=5"></script>
+<script src="assets/js/gallery.js?v=5"></script>
+<script src="assets/js/i18n.js?v=6"></script>
+</body>
+</html>
