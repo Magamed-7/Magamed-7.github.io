@@ -36,6 +36,9 @@
     var el = items[index];
     imgEl.src = el.getAttribute("data-src") || el.getAttribute("src");
     imgEl.alt = el.getAttribute("alt") || "";
+    var rotate = el.getAttribute("data-rotate");
+    imgEl.classList.toggle("lightbox-rotated", !!rotate);
+    imgEl.style.setProperty("--rotate-deg", rotate ? rotate + "deg" : "0deg");
     var multi = items.length > 1;
     prevBtn.style.display = multi ? "flex" : "none";
     nextBtn.style.display = multi ? "flex" : "none";

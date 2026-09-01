@@ -108,7 +108,7 @@ body.page-leaving { animation: page-leave .22s var(--ease) forwards; }
   backdrop-filter: blur(14px);
   border-bottom: 1px solid var(--border);
 }
-.nav .container { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 24px; }
+.nav .container { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 24px; max-width: none; width: 100%; margin: 0; padding-left: 40px; padding-right: 40px; }
 .nav .container > .brand { justify-self: start; }
 .nav .container > .nav-links { justify-self: center; }
 .nav .container > .nav-actions { justify-self: end; }
@@ -415,6 +415,11 @@ body.page-leaving { animation: page-leave .22s var(--ease) forwards; }
   background: #111;
 }
 .lightbox.open img { transform: scale(1); }
+.lightbox img.lightbox-rotated {
+  max-width: 86vh; max-height: min(92vw, 1100px);
+  transform: scale(.96) rotate(var(--rotate-deg, 0deg));
+}
+.lightbox.open img.lightbox-rotated { transform: scale(1) rotate(var(--rotate-deg, 0deg)); }
 .lightbox-close {
   position: absolute; top: 22px; right: 26px; width: 46px; height: 46px; border-radius: 50%;
   background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.18); color: #fff;
@@ -476,6 +481,7 @@ body.page-leaving { animation: page-leave .22s var(--ease) forwards; }
 @media (max-width: 900px) { .ach-row { grid-template-columns: 1fr; gap: 28px; } }
 .ach-row.reverse .ach-row-media { order: 2; }
 .ach-row-media img { border-radius: var(--radius-card); border: 1px solid var(--border); box-shadow: var(--shadow); width: 100%; cursor: zoom-in; }
+.stack-wrap-sm .stack-carousel { max-width: 260px; }
 .ach-row-text .medal { font-size: 24px; color: var(--accent); }
 .ach-row-text h4 { margin-top: 12px; font-size: 20px; }
 .ach-row-text p { margin-top: 12px; color: var(--text-dim); font-size: 15px; line-height: 1.75; }
@@ -488,9 +494,14 @@ body.page-leaving { animation: page-leave .22s var(--ease) forwards; }
 .ach-full.ach-full-contain img { max-height: 780px; object-fit: contain; }
 .ach-banner {
   border-radius: var(--radius-card); overflow: hidden; border: 1px solid var(--border);
-  background: var(--bg-elevated); display: flex; justify-content: center;
+  background: var(--bg-elevated); display: flex; align-items: center; justify-content: center;
+  height: 360px;
 }
-.ach-banner img { width: 100%; max-height: 460px; object-fit: contain; cursor: zoom-in; }
+.ach-banner img { width: 360px; height: auto; max-width: none; transform: rotate(-90deg); cursor: zoom-in; }
+@media (max-width: 560px) {
+  .ach-banner { height: 220px; }
+  .ach-banner img { width: 220px; }
+}
 .ach-full-caption {
   position: absolute; left: 0; right: 0; bottom: 0; padding: 28px 30px;
   background: linear-gradient(to top, rgba(2,4,8,.85), transparent);
