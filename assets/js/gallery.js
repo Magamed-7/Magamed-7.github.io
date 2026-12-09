@@ -150,7 +150,8 @@
     cards.forEach(function (card, i) {
       card.addEventListener("click", function () {
         if (i === current) {
-          if (group) openAt(group, i);
+          var idx = groups[group] ? groups[group].indexOf(card) : -1;
+          if (idx !== -1) openAt(group, idx);
         } else {
           current = i;
           render();
